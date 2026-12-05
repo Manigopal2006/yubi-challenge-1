@@ -3,7 +3,7 @@
 Candidate Name: Manigopal Kakkireni
 Institution & Roll Identifier: VIT-AP | 23BCE7466
 GitHub Repository Link: [yubi-challenge-1](https://github.com/Manigopal2006/yubi-challenge-1)
-Target Commit Hash: [Fill in the exact submission commit SHA]
+Target Commit Hash: 117e95ecc5771dc715236919debb39282a9b03a2
 
 ## 1. Problem Definition
 
