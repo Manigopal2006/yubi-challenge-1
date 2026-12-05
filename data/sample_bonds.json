@@ -1,0 +1,23 @@
+{
+  "settlement_date": "2026-01-15",
+  "bond": {
+    "identifier": "YUBI-2029-5.00",
+    "issue_date": "2024-01-15",
+    "maturity_date": "2029-01-15",
+    "coupon_rate": "0.05",
+    "frequency": 2,
+    "face": "100",
+    "day_count": "ACT/ACT-ICMA",
+    "business_day": "MODIFIED_FOLLOWING",
+    "calendar": "WEEKEND"
+  },
+  "curve": [
+    {"tenor_years": "0.5", "zero_rate": "0.041"},
+    {"tenor_years": "1", "zero_rate": "0.042"},
+    {"tenor_years": "3", "zero_rate": "0.045"},
+    {"tenor_years": "5", "zero_rate": "0.047"}
+  ],
+  "elasticity": "1.2",
+  "reference_price": "100",
+  "reference_demand": "1000"
+}

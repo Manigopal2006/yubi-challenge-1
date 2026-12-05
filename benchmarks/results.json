@@ -1,0 +1,29 @@
+{
+  "benchmark": "single-threaded repeated sample bond pricing",
+  "measured_at_utc": "2026-12-05T20:56:06.368679+00:00",
+  "environment": {
+    "python": "3.13.5",
+    "implementation": "CPython",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "processor": "arm",
+    "dependencies": "Python standard library only"
+  },
+  "workload": {
+    "request": "data/sample_bonds.json",
+    "iterations": 5000,
+    "warmup_iterations": 100,
+    "cash_flows_per_pricing": 6,
+    "curve_nodes": 4
+  },
+  "results": {
+    "latency_us": {
+      "min": 50.0,
+      "median": 50.666,
+      "p95": 51.75,
+      "p99": 54.625,
+      "max": 65.875
+    },
+    "throughput_pricings_per_second": 19623.95,
+    "timing_method": "perf_counter_ns; includes Python call and result construction"
+  }
+}
